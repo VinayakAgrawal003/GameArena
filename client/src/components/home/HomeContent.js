@@ -78,7 +78,7 @@ export default function HomeContent({
                       averageRating={game.averageRating || 0}
                       totalReviews={game.totalReviews || 0}
                       onPlay={() => {
-                        window.location.href = `/game/${game._id}`;
+                        window.location.href = `/popular/game/${game._id}`;
                       }}
                     />
                   </Grid>
